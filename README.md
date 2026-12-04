@@ -68,3 +68,6 @@ Commands: `/home`, `/vault`, `/works`, `/archive`, `/contact`, `/github`, `/blue
 ## Notes
 - `/my-projects` requires a Clerk user with GitHub OAuth connected.
 - Convex auth requires `convex/auth.config.ts` to match your Clerk Frontend API URL.
+
+## License
+MIT — see [LICENSE](LICENSE).
