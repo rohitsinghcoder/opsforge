@@ -1,14 +1,17 @@
 # Gem - Echo Studio Portfolio
 
-A futuristic, interactive portfolio site for Echo Studio with 3D visuals, blueprint diagnostics, an AI command palette, and Convex-backed analytics.
+A futuristic, interactive portfolio site for Echo Studio with 3D visuals, blueprint diagnostics, an AI command palette, a live code playground, and Convex-backed analytics.
+
+**Live Demo:** [gem-one-iota.vercel.app](https://gem-one-iota.vercel.app)
 
 ## Highlights
-- 3D morphing background sphere with React Three Fiber and cinematic motion via Framer Motion.
+- 3D morphing background sphere, Solar System navigator, and Particle Idea Forge built with React Three Fiber and Framer Motion.
 - Blueprint mode with grid overlay, component metadata HUD, and interaction heatmap.
-- Command palette (Cmd/Ctrl+K) with navigation, /ask AI assistant, and /override breach sequence.
-- Project Vault with horizontal scroll explorer and detailed case study pages.
-- Clerk authentication with protected routes and GitHub-linked "My Projects".
-- Convex backend for project data, user tracking, system logs, and heatmap interactions.
+- Command palette (Cmd/Ctrl+K) with route navigation, `/ask` AI assistant, and `/override` breach sequence.
+- Interactive AI Code Playground powered by Sandpack, plus AI Idea Generator and voice chat support.
+- Project Vault with horizontal scroll explorer, detailed case studies, Project Builder, and shareable project links.
+- Clerk authentication with protected routes and GitHub-linked "My Projects" with AI repository analysis.
+- Convex backend for project data, user tracking, system logs, rate limiting, and heatmap interactions.
 
 ## Routes
 - `/` Home landing.
@@ -17,11 +20,17 @@ A futuristic, interactive portfolio site for Echo Studio with 3D visuals, bluepr
 - `/works/:slug` Project detail.
 - `/archive` Timeline-style project list.
 - `/contact` Contact form.
+- `/ideas` AI Idea Generator.
+- `/navigate` 3D Solar System navigator.
+- `/forge` 3D Particle Idea Forge.
+- `/playground` Live Sandpack code playground with AI assistant.
 - `/my-projects` GitHub repositories + AI analysis (signed-in only).
+- `/builder` and `/builder/:id` Project Builder (signed-in only).
+- `/p/:slug` Shared project page.
 
 ## Command palette
 Open with Cmd/Ctrl+K.
-Commands: `/home`, `/vault`, `/works`, `/archive`, `/contact`, `/github`, `/blueprint`, `/ask`, `/override`.
+Commands: `/home`, `/vault`, `/works`, `/archive`, `/contact`, `/github`, `/ideas`, `/builder`, `/playground`, `/navigate`, `/forge`, `/blueprint`, `/ask`, `/override`.
 
 ## Data flow
 - Projects are seeded from `src/data/projects` into Convex on first load if empty.
@@ -34,14 +43,16 @@ Commands: `/home`, `/vault`, `/works`, `/archive`, `/contact`, `/github`, `/blue
 - Tailwind CSS v4
 - React Three Fiber + Drei + Three.js
 - Framer Motion
+- Sandpack (`@codesandbox/sandpack-react`)
 - Clerk (auth)
 - Convex (database + analytics)
-- Google Gemini (AI assistant + repo analysis)
+- Google Gemini (AI assistant, playground & repo analysis)
+- Vitest (unit tests)
 
 ## Local development
 1. Install dependencies:
    `npm install`
-2. Create a `.env.local` with:
+2. Create a `.env.local` (see `.env.example`) with:
    ```
    VITE_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
    VITE_CONVEX_URL=your_convex_deployment_url
@@ -64,6 +75,7 @@ Commands: `/home`, `/vault`, `/works`, `/archive`, `/contact`, `/github`, `/blue
 - `npm run build` - typecheck + build
 - `npm run preview` - preview build
 - `npm run lint` - lint code
+- `npm run test` - run Vitest unit tests
 
 ## Notes
 - `/my-projects` requires a Clerk user with GitHub OAuth connected.
