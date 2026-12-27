@@ -5,20 +5,40 @@ A futuristic, interactive portfolio site for Echo Studio with 3D visuals, bluepr
 **Live Demo:** [gem-one-iota.vercel.app](https://gem-one-iota.vercel.app)
 
 <p align="center">
-  <img src="docs/screens/cover.webp" width="820" alt="The Forge particle scene">
+  <a href="docs/screens/cover.webp">
+    <img src="docs/screens/cover.webp" width="720" alt="OpsForge showcase preview displaying The Forge 3D particle nebula scene inside Echo Studio" />
+  </a>
 </p>
 
-Local previews of the 3D interface with sample backend state. The navigation view shows the project areas as planets.
+Local previews of the 3D interface with sample backend state. The navigation view shows the project areas as planets. [View OpsForge in the portfolio ↗](https://rohit-singh-dev.vercel.app/#project/opsforge)
 
-<details>
-<summary>View 3 screenshots</summary>
-
-<p align="center">
-  <a href="docs/screens/ops-home.webp"><img src="docs/screens/ops-home.webp" width="92%" alt="Studio home"></a>
-  <a href="docs/screens/ops-navigate.webp"><img src="docs/screens/ops-navigate.webp" width="92%" alt="Solar system navigation"></a>
-  <a href="docs/screens/ops-forge.webp"><img src="docs/screens/ops-forge.webp" width="92%" alt="Particle scene"></a>
-</p>
-</details>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="docs/screens/ops-home.webp">
+        <img src="docs/screens/ops-home.webp" width="100%" alt="Echo Studio home landing page with interactive 3D background sphere, navigation header, FPS telemetry bar, and Explore button" />
+      </a>
+      <br />
+      <sub><strong>Studio Home</strong> — Landing view with the morphing 3D sphere, top navigation, and live FPS HUD.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="docs/screens/ops-navigate.webp">
+        <img src="docs/screens/ops-navigate.webp" width="100%" alt="3D Solar System orbital navigator mapping Works, Archive, Ideas, Playground, Contact, and Vault as clickable planets" />
+      </a>
+      <br />
+      <sub><strong>3D Solar System Navigation</strong> — Orbital map presenting each project area as an interactive planet with an Orbital Registry legend.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="docs/screens/ops-forge.webp">
+        <img src="docs/screens/ops-forge.webp" width="440" alt="The Forge 3D particle nebula workspace with drag-to-rotate and scroll-to-zoom controls" />
+      </a>
+      <br />
+      <sub><strong>The Forge</strong> — Interactive React Three Fiber particle nebula with drag-to-rotate and scroll-to-zoom exploration.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Highlights
 - 3D morphing background sphere, Solar System navigator, and Particle Idea Forge built with React Three Fiber and Framer Motion.
