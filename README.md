@@ -4,6 +4,22 @@ A futuristic, interactive portfolio site for Echo Studio with 3D visuals, bluepr
 
 **Live Demo:** [gem-one-iota.vercel.app](https://gem-one-iota.vercel.app)
 
+<p align="center">
+  <img src="docs/screens/cover.webp" width="820" alt="The Forge particle scene">
+</p>
+
+Local previews of the 3D interface with sample backend state. The navigation view shows the project areas as planets.
+
+<details>
+<summary>View 3 screenshots</summary>
+
+<p align="center">
+  <a href="docs/screens/ops-home.webp"><img src="docs/screens/ops-home.webp" width="92%" alt="Studio home"></a>
+  <a href="docs/screens/ops-navigate.webp"><img src="docs/screens/ops-navigate.webp" width="92%" alt="Solar system navigation"></a>
+  <a href="docs/screens/ops-forge.webp"><img src="docs/screens/ops-forge.webp" width="92%" alt="Particle scene"></a>
+</p>
+</details>
+
 ## Highlights
 - 3D morphing background sphere, Solar System navigator, and Particle Idea Forge built with React Three Fiber and Framer Motion.
 - Blueprint mode with grid overlay, component metadata HUD, and interaction heatmap.
